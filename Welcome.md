@@ -5,3 +5,5 @@ This project is being developed by interns participating in the program "InternL
 * Backend - Rest API and admin panel.
 * **Frontend** is a client part intended for users of the Cashback Bonus system, using the RestApi backend part through JWT token Authorization.
 
+![demo](https://i.imgur.com/IX6EI3f.png)
+
