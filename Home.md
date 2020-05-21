@@ -5,8 +5,8 @@
 
 
 
-### `Author: Timur Kasenov COM-18`
-### `Bishkek 2020`
+
+
 
 
 Title of the Project | Quiz Application
@@ -20,3 +20,6 @@ Proposed activities | Presentation in Zoom
 Estimative budget | Free budget
 Proposed partners | Nobody
 Git repository link | https://github.com/zaiyr00/quiz-spring-boot-app
+
+### `Author: Timur Kasenov COM-18`
+### `Bishkek 2020`
