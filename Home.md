@@ -1,8 +1,8 @@
 # Cashback bonus system: Client App
 
-_**CS 204: Back-end Development with Spring Framework
+**CS 204: Back-end Development with Spring Framework**
 ***
-**_
+
 
 
 ### `Author: Timur Kasenov COM-18`
