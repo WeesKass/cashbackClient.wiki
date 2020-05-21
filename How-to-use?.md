@@ -1,4 +1,7 @@
-* `First thing you see is login screen:`
+* `First thing you see is login screen: 
+login:555-025-045
+password:123456
+`
 ![login](https://i.imgur.com/wac5Iv6.png)
 
 * `After you log in you will see the main page:`
