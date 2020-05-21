@@ -19,7 +19,7 @@ Expected outcomes | To understand the Java Spring Boot Framework and how to make
 Proposed activities | Presentation in Zoom
 Estimative budget | Free budget
 Proposed partners | Nobody
-Git repository link | https://github.com/zaiyr00/quiz-spring-boot-app
+Git repository link | https://github.com/WeesKass/cashbackClient/tree/dev
 
 ### `Author: Timur Kasenov COM-18`
 ### `Bishkek 2020`
