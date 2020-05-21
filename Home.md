@@ -11,7 +11,7 @@
 
 Title of the Project | Quiz Application
 -- | --
-Topic addressed by the project | A classic quiz web application where the user will be asked a question with answer options and he needs to choose the appropriate
+Topic addressed by the project | Cashback bonus system. 
 Background | Recently I had an opportunity to get internship in the local company. This project is being developed by interns participating in the program "InternLabs O!" from the company Nurtelecom.
 Aim of the project (what) | The aim is to create some kind of educational program that will help people test their knowledge
 Objectives of the project (why) | This is an International Ala-Too University project marking the end of the studying Backend. It's purpose is to build a system that uses Java Spring Boot Framework, is connected to a PostgreSQL database.
